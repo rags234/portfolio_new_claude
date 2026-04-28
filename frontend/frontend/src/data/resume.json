@@ -1,6 +1,6 @@
 {
     "name": "RAJAT SAGAR MEHTA",
-    "locationLine": "Montreal, Quebec",
+    "locationLine": "Canada Permanent Resident · Available to relocate",
     "contactLine": "rasame587@gmail.com | (226) 961-6981",
     "links": [
       { "label": "LinkedIn", "href": "https://linkedin.com/in/rajat-sagar-mehta-45b227211" },
@@ -8,7 +8,7 @@
     ],
     "meta": [
       "Eligibility: Authorized to work in Canada (Permanent Resident)",
-      "Language Proficiency: English, French"
+      "Language Proficiency: English (fluent), French (TCF certified)"
     ],
     "workExperience": [
       {
@@ -49,44 +49,57 @@
     "education": [
       {
         "school": "Loyalist College in Toronto",
-        "program": "Ontario College Graduate Certificate in Cloud Computing (81%, Dean’s List)",
+        "program": "Ontario College Graduate Certificate in Cloud Computing (81%, Dean's List)",
         "location": "Toronto, ON, Canada",
-        "dates": "Jan 2023 – Aug 2024"
+        "dates": "Jan 2023 – Aug 2024",
+        "note": "Focused on AWS, Azure, GCP, Docker, Kubernetes, and cloud-native architectures. Completed while pursuing Canadian Permanent Residency."
       },
       {
         "school": "Thapar Institute of Engineering and Technology",
         "program": "Bachelor of Engineering (B.E.) in Computer Science",
-        "location": "India",
+        "location": "Patiala, India",
         "dates": "Jul 2016 – Jun 2020"
       }
     ],
     "certifications": [
-      "Microsoft Azure Developer (AZ-204) — Issued: Mar 2024 – Present",
-      "AWS Certified Cloud Practitioner — Issued: Dec 2023 – Present",
-      "Google Cloud Professional Data Engineer — Issued: Mar 2024 – Present"
+      "Microsoft Azure Developer (AZ-204) — Issued: Mar 2024",
+      "AWS Certified Cloud Practitioner — Issued: Dec 2023",
+      "Google Cloud Professional Data Engineer — Issued: Mar 2024",
+      "TCF Canada — French Language Proficiency (Immigration Canada) — May 2025"
     ],
     "skills": {
       "Languages": ["Java", "JavaScript", "Python"],
       "Frameworks": ["Spring Boot", "React.js", "Node.js", "Express.js"],
+      "Cloud & DevOps": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "CI/CD"],
       "Databases": ["MySQL", "MongoDB"],
-      "Tools": ["Git", "Docker", "AWS", "Kafka"]
+      "Tools": ["Git", "Kafka", "REST APIs", "Microservices"]
     },
     "projects": [
       {
+        "name": "Personal Portfolio Website",
+        "tech": ["React.js", "Spring Boot", "JWT", "PostgreSQL", "Docker", "Render"],
+        "bullets": [
+          "Built and deployed a full-stack portfolio with a React frontend and Spring Boot REST API backend.",
+          "Implemented JWT-based admin authentication, contact form with database persistence, and dynamic project management via a protected admin panel.",
+          "Containerized with Docker and deployed on Render — demonstrating end-to-end cloud deployment skills."
+        ]
+      },
+      {
+        "name": "Event-Driven Microservices with Kafka",
+        "tech": ["Spring Boot", "Apache Kafka", "REST APIs", "Docker"],
+        "bullets": [
+          "Designed an event-driven architecture using Apache Kafka to decouple microservices for a currency conversion system.",
+          "Implemented producer/consumer services with Spring Boot, enabling asynchronous processing and horizontal scalability.",
+          "Containerized all services with Docker Compose for consistent local and cloud deployment."
+        ]
+      },
+      {
         "name": "MERN Online Bookstore",
         "tech": ["MongoDB", "Express.js", "React.js", "Node.js"],
-        "bullets": ["Developed a full-stack bookstore application with authentication and CRUD operations."]
-      },
-      {
-        "name": "Portfolio Website",
-        "tech": ["React.js", "CSS", "HTML"],
-        "bullets": ["Built a personal portfolio showcasing projects, skills, and certifications."]
-      },
-      {
-        "name": "Currency Calculator & Event-Driven Microservices",
-        "tech": ["Spring Boot", "Apache Kafka", "REST APIs"],
-        "bullets": ["Implemented currency conversion service and event-driven architecture with Kafka integration."]
+        "bullets": [
+          "Developed a full-stack e-commerce bookstore with user authentication, product catalog, and order management.",
+          "Implemented JWT authentication, RESTful API design, and MongoDB data modeling for a complete end-to-end application."
+        ]
       }
     ]
   }
-  
