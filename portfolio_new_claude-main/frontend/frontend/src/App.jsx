@@ -30,7 +30,7 @@ export default function App() {
         <footer className="footer">
           <span style={{fontFamily:"var(--mono)"}}>Rajat Sagar Mehta</span>
           <span className="footer-sep">·</span>
-          <span>Montreal, QC</span>
+          <span>India · Canada PR</span>
           <span className="footer-sep">·</span>
           <span>Java · Spring Boot · Cloud</span>
           <span className="footer-sep">·</span>
