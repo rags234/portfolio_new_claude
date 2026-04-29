@@ -6,7 +6,7 @@ export default function Navbar() {
       <div className="nav-inner">
         <NavLink to="/" className="nav-brand" aria-label="Home">
           <span className="nav-name">RAJAT SAGAR MEHTA</span>
-          <span className="nav-role">software engineer</span>
+          <span className="nav-role">Backend Engineer · Java &amp; Spring Boot</span>
         </NavLink>
         <div className="nav-links">
           {[
