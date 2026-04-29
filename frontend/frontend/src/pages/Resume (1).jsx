@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import resume from "../data/resume.json";
 import profilePhoto from "../assets/profile.jpeg";
 
@@ -69,6 +70,7 @@ const SERVICES = [
 ];
 
 export default function Resume() {
+  const navigate = useNavigate();
   return (
     <div>
       {/* Hero */}
@@ -97,7 +99,7 @@ export default function Resume() {
                   {l.label} ↗
                 </a>
               ))}
-              <a href="mailto:rasame587@gmail.com" className="hero-link hire-link">Hire Me ↗</a>
+              <button onClick={() => navigate('/contact')} className="hero-link hire-link">Hire Me ↗</button>
               <a href="/resume.pdf" download className="hero-link download-link">⬇ Resume PDF</a>
             </div>
           </div>
